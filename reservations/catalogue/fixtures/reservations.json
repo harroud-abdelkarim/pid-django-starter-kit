@@ -1,0 +1,68 @@
+[
+{
+  "model": "catalogue.reservation",
+  "pk": 1,
+  "fields": {
+    "booking_date": "2027-01-01T00:57:09.850Z",
+    "status": "en attente",
+    "user": [
+      "admin"
+    ]
+  }
+},
+{
+  "model": "catalogue.reservation",
+  "pk": 2,
+  "fields": {
+    "booking_date": "2027-01-01T00:57:36.770Z",
+    "status": "annulée",
+    "user": [
+      "admin"
+    ]
+  }
+},
+{
+  "model": "catalogue.reservation",
+  "pk": 3,
+  "fields": {
+    "booking_date": "2027-01-01T00:58:05.459Z",
+    "status": "payée",
+    "user": [
+      "admin"
+    ]
+  }
+},
+{
+  "model": "catalogue.reservation",
+  "pk": 4,
+  "fields": {
+    "booking_date": "2027-01-01T00:58:32.662Z",
+    "status": "payée",
+    "user": [
+      "anna"
+    ]
+  }
+},
+{
+  "model": "catalogue.reservation",
+  "pk": 5,
+  "fields": {
+    "booking_date": "2027-01-01T01:17:11.434Z",
+    "status": "payée",
+    "user": [
+      "admin"
+    ]
+  }
+},
+{
+  "model": "catalogue.reservation",
+  "pk": 6,
+  "fields": {
+    "booking_date": "2027-01-01T01:17:23.919Z",
+    "status": "en attente",
+    "user": [
+      "anna"
+    ]
+  }
+}
+]
