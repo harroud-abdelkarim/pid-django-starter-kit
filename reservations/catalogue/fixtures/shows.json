@@ -1,0 +1,75 @@
+[
+{
+  "model": "catalogue.show",
+  "pk": 1,
+  "fields": {
+    "slug": "ayiti",
+    "title": "Ayiti",
+    "description": null,
+    "poster_url": null,
+    "duration": null,
+    "created_in": 2010,
+    "location": [
+      "espace-delvaux-la-venerie",
+      "https://www.lavenerie.be"
+    ],
+    "bookable": true,
+    "created_at": "2027-01-02T15:50:00.737Z",
+    "updated_at": null
+  }
+},
+{
+  "model": "catalogue.show",
+  "pk": 2,
+  "fields": {
+    "slug": "cible-mouvante",
+    "title": "Cible mouvante",
+    "description": null,
+    "poster_url": null,
+    "duration": null,
+    "created_in": 2012,
+    "location": [
+      "dexia-art-center",
+      null
+    ],
+    "bookable": true,
+    "created_at": "2027-01-02T15:50:27.880Z",
+    "updated_at": null
+  }
+},
+{
+  "model": "catalogue.show",
+  "pk": 3,
+  "fields": {
+    "slug": "ceci-nest-pas-un-chanteur-belge",
+    "title": "Ceci n'est pas un chanteur belge",
+    "description": null,
+    "poster_url": null,
+    "duration": null,
+    "created_in": 2014,
+    "location": null,
+    "bookable": true,
+    "created_at": "2027-01-02T15:50:51.204Z",
+    "updated_at": null
+  }
+},
+{
+  "model": "catalogue.show",
+  "pk": 4,
+  "fields": {
+    "slug": "manneke",
+    "title": "Manneke… !",
+    "description": null,
+    "poster_url": null,
+    "duration": null,
+    "created_in": 2011,
+    "location": [
+      "la-samaritaine",
+      "http://www.lasamaritaine.be/"
+    ],
+    "bookable": true,
+    "created_at": "2027-01-02T15:51:16.704Z",
+    "updated_at": null
+  }
+}
+]
